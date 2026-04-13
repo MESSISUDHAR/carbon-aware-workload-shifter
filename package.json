@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "up": "powershell -ExecutionPolicy Bypass -File ./scripts/start-all.ps1",
+    "sync": "powershell -ExecutionPolicy Bypass -File ./scripts/sync.ps1",
     "backend:dev": "npm run dev --prefix backend",
     "frontend:dev": "npm run dev --prefix frontend",
     "backend:start": "npm run start --prefix backend",
